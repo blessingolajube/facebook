@@ -1,0 +1,247 @@
+#background{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    background-color: rgb(60, 60, 231);
+}
+#icon{
+    position: absolute;
+    left: 5%;
+top: 25%;
+height: 60%;
+width: 25%;
+}
+#face{
+    position: absolute;
+    left: 1%;
+    top: 0%;
+    font-size:xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+#me{
+    position: absolute;
+    left: 60%;
+    top: 2%;
+    font-size:small;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    
+}
+#word{
+    position: absolute;
+    left: 70%;
+    top: 2%;
+    font-size:small;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+
+}
+#up{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 12%;
+    background-color: rgb(61, 61, 219);
+}
+.input{
+    position: absolute;
+    left: 60%;
+    top: 50%;
+    width: 8%;
+}
+.put{
+    position: absolute;
+    left: 70%;
+    top:50% ;
+    width: 8%;
+    
+}
+#left{
+    position: absolute;
+    width: 50%;
+    height: 88%;
+    left: 0;
+    background-color: ghostwhite;
+    top: 12%;
+    background-image: url(imagws/fbicon.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#right{
+    position: absolute;
+    width: 50%;
+    height: 88%;
+    left:50% ;
+    background-color: ghostwhite;
+    top: 12%;
+
+}
+#get{
+    position: absolute;
+    left: 70%;
+    top: 80%;
+    font-size: x-small;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue
+}
+#us{
+   position: absolute; 
+   left: 80%;
+   top: 50%;
+   background-color: rgb(144, 144, 227);
+   color: aliceblue;
+
+}
+#paragraph{
+    position: absolute;
+    top: 2%;
+    right: 25%;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#an{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+#free{
+    font-size: large;
+}
+.of{
+    position: absolute;
+    top: 23%;
+    left: 24%;
+    right: 22%;
+    padding: 1%;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    outline: none;
+    width: 21%;
+}
+.sur{
+    position: absolute;
+    top: 23%;
+    right: 10.5%;
+    padding:1%;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    
+}
+.mobile{
+    position: absolute;
+    top:31% ;
+    right:10.5% ;
+    padding:1% ;
+    width:53% ;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    left: 24%;
+    width: 65%;
+}
+.passw{
+    position: absolute;
+    top:39% ;
+    right:10.5% ;
+    padding:1% ;
+    width:53% ;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    left: 24%;
+    width: 65%;
+} 
+#birth{
+    position: absolute;
+    font-size: normal;
+    font-family: Arial, Helvetica, sans-serif;
+    top: 45%;
+    right: 57%;
+}
+.date{
+    position: absolute;
+    top:53% ;
+    right:58.5% ;
+    padding:1% ;
+    width:6% ;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    left: 24%;
+    width: 65%;
+}
+.date1{
+    position: absolute;
+    top:53% ;
+    right:37% ;
+    padding:1% ;
+    width:6% ;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    left: 24%;
+    width: 65%;
+}
+.date2{
+    position: absolute;
+    top:53% ;
+    right:48% ;
+    padding:1% ;
+    width:6% ;
+    outline: none;
+    border-color: whitesmoke;
+    border-radius: 3px;
+    left: 24%;
+    width: 65%;
+}
+#why{
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    color: rgb(116, 116, 158);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+#click{
+    position: absolute;
+    top: 78%;
+    right: 7%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+#cook{
+    color: rgb(111, 111, 148);
+    font-weight: bold;
+}
+#cookies{
+    color: rgb(111, 111, 148);
+    font-weight: bold; 
+}
+#signup{
+    position: absolute;
+    top: 100%;
+    background-color: green;
+    color: white;
+    padding: 1%;
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    width: 28%;
+    left: 50%;
+}
+#page{
+    color: rgb(111, 111, 148);
+    font-weight: bold;  
+#brand{
+    position: absolute;
+    top: 90%;
+    right: 25%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+
+}
